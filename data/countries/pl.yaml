@@ -1,0 +1,23 @@
+country: PL
+name: Poland
+updated: 2026-12-03
+register:
+  name: BDO (waste database), Polish only
+  url: https://bdo.mos.gov.pl
+  source: {url: "https://bdo.mos.gov.pl", type: official, checked: 2026-12-03}
+authorised_rep:
+  required: unknown
+  status: proposed
+  note: The bill creating an authorised representative for packaging was still going through parliament in March 2026.
+  source: {url: "https://www.dlapiper.com/insights/publications/product-regulation-and-compliance-update-series/2026/march-2026", type: consultancy, checked: 2026-12-03}
+small_threshold:
+  note: Not confirmed.
+  source: null
+pros: []
+unconfirmed:
+  - claim: "No small-seller threshold."
+    source: {url: "https://www.taxually.com/blog/epr-obligations-by-country", type: consultancy, checked: 2026-12-03}
+gaps:
+  - Whether the representative reform has passed.
+  - BDO registration fee and whether a Polish tax ID (NIP) is needed.
+  - Packaging recovery organisations and their minimum fees.

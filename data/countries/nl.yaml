@@ -1,0 +1,27 @@
+country: NL
+name: Netherlands
+updated: 2026-12-03
+register:
+  name: Verpact (Afvalfonds Verpakkingen); producer register expected before Q2 2028
+  url: https://www.verpact.nl
+  source: {url: "https://www.verpact.nl/sites/default/files/2026-09/vrp_ppwr_micro_ondernemingen_03.pdf", type: official, checked: 2026-12-03}
+authorised_rep:
+  required: unknown
+  status: unknown
+  note: Not checked against an official source yet.
+  source: null
+small_threshold:
+  note: Below 50,000 kg of packaging per year you neither declare nor pay. Also applies to foreign web shops selling to Dutch consumers. Verpact expects the threshold to end with the first report to the producer register, "expected from 2029" at the latest. Does not apply to single-use plastics or deposit packaging.
+  kg_per_year: 50000
+  until: "2029 (expected)"
+  source: {url: "https://www.verpact.nl/sites/default/files/2026-09/vrp_ppwr_micro_ondernemingen_03.pdf", type: official, checked: 2026-12-03}
+pros:
+  - name: Verpact
+    url: https://www.verpact.nl
+    year: 2026
+    min_fee_eur: 0
+    note: 0 € while you stay below 50,000 kg per year.
+    source: {url: "https://business.gov.nl/regulation/packaging-waste-management-contribution/", type: official, checked: 2026-12-03}
+unconfirmed: []
+gaps:
+  - Authorised representative rule for sellers not established in NL.

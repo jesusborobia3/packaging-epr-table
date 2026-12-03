@@ -1,0 +1,27 @@
+country: IT
+name: Italy
+updated: 2026-12-03
+register:
+  name: CONAI membership (and RENAP)
+  url: https://www.conai.org/en/?p=24301
+  source: {url: "https://www.conai.org/en/?p=24301", type: official, checked: 2026-12-03}
+authorised_rep:
+  required: unknown
+  status: unknown
+  note: CONAI has a page on foreign sellers using platforms (art. 178-quater D.Lgs. 152/2006, simplified procedure), but it blocks automated reading.
+  source: {url: "https://www.conai.org/en/?p=24301", type: official, checked: 2026-12-03}
+small_threshold:
+  note: Not confirmed.
+  source: null
+pros:
+  - name: CONAI
+    url: https://www.conai.org
+    year: 2026
+    min_fee_eur: null
+    note: 2026 flat-rate contributions are in an official PDF that blocks automated download.
+    source: {url: "https://www.conai.org/download/procedura-semplificata-per-la-dichiarazione-del-contributo-ambientale-conai-sulle-etichette-mod-6-14-aggiornamento-sui-valori-dei-contributi-forfettari-per-lanno-2026", type: official, checked: 2026-12-03}
+unconfirmed:
+  - claim: "Representative with Italian VAT number (partita IVA) and certified e-mail (PEC); RENAP registration within 60 days."
+    source: {url: "https://vatcompliance.co/it/guide/epr/italia/", type: consultancy, checked: 2026-12-03}
+gaps:
+  - Everything official. Good first issue for someone who can open conai.org in a browser.

@@ -1,0 +1,27 @@
+country: BE
+name: Belgium
+updated: 2026-12-03
+register:
+  name: Fost Plus membership (household packaging)
+  url: https://www.fostplus.be/en/members/become-a-fost-plus-member
+  source: {url: "https://www.fostplus.be/en/members/become-a-fost-plus-member", type: official, checked: 2026-12-03}
+authorised_rep:
+  required: unknown
+  status: unknown
+  note: Fost Plus refers foreign companies and web shops to its customer service (members@fostplus.be).
+  source: {url: "https://www.fostplus.be/en/members/become-a-fost-plus-member", type: official, checked: 2026-12-03}
+small_threshold:
+  note: No weight threshold to join. The 300 t / 100 t figures on the page are for the three-year prevention plan.
+  kg_per_year: 0
+  source: {url: "https://www.fostplus.be/en/members/become-a-fost-plus-member", type: official, checked: 2026-12-03}
+pros:
+  - name: Fost Plus
+    url: https://www.fostplus.be
+    year: 2026
+    min_fee_eur: 100
+    note: 50 € per year with direct debit.
+    vat: unknown
+    source: {url: "https://www.fostplus.be/en/members/become-a-fost-plus-member", type: official, checked: 2026-12-03}
+unconfirmed: []
+gaps:
+  - Rules for foreign web shops (authorised representative, IVCIE declaration).

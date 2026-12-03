@@ -1,0 +1,30 @@
+country: DE
+name: Germany
+updated: 2026-12-03
+register:
+  name: LUCID packaging register (ZSVR)
+  url: https://www.verpackungsregister.org/en/registration
+  fee_eur: 0
+  source: {url: "https://www.verpackungsregister.org/en/registration", type: official, checked: 2026-12-03}
+authorised_rep:
+  required: "from 2026-08-12"
+  status: in_force
+  note: Not required under the old VerpackG; PPWR art. 45 requires it for producers not established in Germany.
+  source: {url: "https://eur-lex.europa.eu/eli/reg/2025/40/oj", type: official, checked: 2026-12-03}
+small_threshold:
+  note: None. You register from the first sales packaging.
+  kg_per_year: 0
+  source: {url: "https://www.verpackungsregister.org/en/registration", type: official, checked: 2026-12-03}
+pros:
+  - name: Lizenzero (Interseroh+ dual system)
+    url: https://www.lizenzero.de
+    year: 2026
+    min_fee_eur: 39
+    vat: excluded
+    note: "\"ab 39 Euro pro Jahr\" on the pricing page."
+    source: {url: "https://www.lizenzero.de/lizenzkosten/", type: official, checked: 2026-12-03}
+unconfirmed:
+  - claim: "The Council position of 2026-10-21 would suspend the authorised representative for producers placing under 1 t per year in another Member State. Not law yet."
+    source: {url: "https://www.taxually.com/blog/epr-obligations-by-country", type: consultancy, checked: 2026-12-03}
+gaps:
+  - Minimum price of other dual systems (zmart, PreZero, Reclay…).

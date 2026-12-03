@@ -1,0 +1,30 @@
+country: AT
+name: Austria
+updated: 2026-12-03
+register:
+  name: EDM (Elektronisches Datenmanagement) via a licensed compliance scheme
+  url: https://www.usp.gv.at/umwelt-verkehr/abfallarten/transport-und-verkaufsverpackungen/bevollmaechtigte-fuer-verpackungen-und-einwegkunststoffprodukte.html
+  source: {url: "https://www.usp.gv.at/umwelt-verkehr/abfallarten/transport-und-verkaufsverpackungen/bevollmaechtigte-fuer-verpackungen-und-einwegkunststoffprodukte.html", type: official, checked: 2026-12-03}
+authorised_rep:
+  required: "yes"
+  status: in_force
+  since: 2023-01-01
+  note: Distance sellers to Austrian consumers without an Austrian establishment must appoint an authorised representative (B2C only).
+  source: {url: "https://www.jusline.at/gesetz/vvo/paragraf/16d.pdf", type: official, checked: 2026-12-03}
+small_threshold:
+  note: ARA flat-fee scheme if you place no more than 1,500 kg household and 1,500 kg commercial packaging per calendar year.
+  kg_per_year: 1500
+  source: {url: "https://ara.at/uploads/Dokumente/AGB/ARA-AGB-2025.pdf", type: official, checked: 2026-12-03}
+pros:
+  - name: ARA (Altstoff Recycling Austria)
+    url: https://www.ara.at
+    year: 2026
+    min_fee_eur: 90
+    flat_fee_eur: 150
+    flat_fee_condition: "≤ 1,500 kg household and ≤ 1,500 kg commercial packaging per year (ARA AGB section XVII)"
+    vat: excluded
+    source: {url: "https://ara.at/uploads/Dokumente/Tarifbl%C3%A4tter/ARA-tariff-rates-2026.pdf", type: official, checked: 2026-12-03}
+unconfirmed: []
+gaps:
+  - Prices of authorised representatives that publish them.
+  - Minimum fees of the other Austrian compliance schemes (Reclay, Interseroh, Landbell…).
