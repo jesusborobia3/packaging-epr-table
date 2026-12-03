@@ -1,0 +1,16 @@
+body { font: 16px/1.5 system-ui, sans-serif; max-width: 72rem; margin: 0 auto; padding: 1rem; color: #1b1b1b; }
+h1 { margin-bottom: .2rem; }
+.lead { max-width: 50rem; }
+.warn { background: #fff4d6; border-left: 4px solid #d39e00; padding: .5rem .8rem; max-width: 50rem; }
+.meta, .muted { color: #666; font-size: .9rem; }
+.picker { display: grid; grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr)); gap: .2rem .8rem; margin: .5rem 0; }
+.picker label { white-space: nowrap; }
+.tag { font-size: .75rem; padding: 0 .35rem; border-radius: .3rem; background: #eee; color: #444; }
+.tag.official { background: #d9f2dd; color: #145c1f; }
+table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+th, td { text-align: left; vertical-align: top; padding: .4rem .5rem; border-bottom: 1px solid #ddd; }
+th { background: #f4f4f4; position: sticky; top: 0; }
+.total { font-size: 1.2rem; font-weight: 600; }
+details { margin: .4rem 0; }
+button { margin-left: .5rem; }
+@media (max-width: 40rem) { table, thead, tbody, tr, th, td { display: block; } thead { display: none; } td { border: 0; padding: .1rem 0; } tr { border-bottom: 1px solid #ddd; padding: .5rem 0; } }

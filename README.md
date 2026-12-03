@@ -35,8 +35,16 @@ A Commission proposal and the Council position of 21 Oct 2026 would narrow the r
 ```sh
 python -m venv .venv && .venv/bin/pip install pyyaml pytest
 .venv/bin/python -m epr.data      # validates and writes dist/countries.json and dist/countries.csv
+.venv/bin/python -m epr.site      # builds the static site in _site/ (table, calculator, site.json, feed.xml)
 .venv/bin/python -m pytest -q
+node --test tests/js/             # calculator tests
 ```
+
+## Site
+
+`site/` holds a static page with no build tools: a table of the 27 countries (filter by official fee, no public price or not checked; search by country or scheme), notes and sources per country, and a calculator. Tick the countries you ship to and it adds **only the minimum fees a scheme publishes itself**, lists the countries left out and where you need an authorised representative (its cost is not included). If you give your kg per year, it tells you whether you are under or over a published threshold. It never says you are exempt.
+
+`feed.xml` is an RSS feed of changes to the key fields (cheapest official fee, tariff year, representative rule, thresholds, coverage). `epr.site` compares each build with `data/snapshot.json` and appends to `data/events.json`.
 
 ## License
 

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Packaging EPR table: the cheapest official minimum fee per EU country</title>
+<meta name="description" content="Open table of packaging EPR for small online sellers in the EU: register, authorised representative, small-seller threshold and the cheapest official minimum fee, with sources and dates.">
+<link rel="alternate" type="application/rss+xml" title="Changes" href="feed.xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Packaging EPR table</h1>
+  <p class="lead">What a small online seller needs for packaging EPR in each EU country after the PPWR (12 Aug 2026): where to register, whether you need an authorised representative, the small-seller threshold and the cheapest <strong>official</strong> minimum fee. Every figure links to its source and shows the date it was checked.</p>
+  <p class="warn"><strong>Not legal advice.</strong> This is data with sources, and the rules are changing. A low fee or a threshold does not mean you are exempt. Check the linked source before you act.</p>
+  <p class="meta" id="meta"></p>
+</header>
+
+<main>
+<section id="calc">
+  <h2>Calculator</h2>
+  <p>Tick the countries you ship to. The total adds only the minimum fees that a scheme publishes itself. Representative and service costs are not included.</p>
+  <div id="picker" class="picker"></div>
+  <p>
+    <label>Packaging you ship to each country per year (kg, optional):
+      <input type="number" id="kg" min="0" step="1" inputmode="numeric"></label>
+    <button type="button" id="all-official">Select countries with an official fee</button>
+    <button type="button" id="clear">Clear</button>
+  </p>
+  <div id="result" aria-live="polite"></div>
+</section>
+
+<section id="table">
+  <h2>All 27 countries</h2>
+  <p class="filters">
+    <label>Show
+      <select id="filter">
+        <option value="all">all countries</option>
+        <option value="official">with an official minimum fee</option>
+        <option value="no_public_price">scheme known, no public price</option>
+        <option value="not_checked">not checked yet</option>
+      </select></label>
+    <label>Search <input type="search" id="q" placeholder="country or scheme"></label>
+  </p>
+  <table>
+    <thead><tr><th>Country</th><th>Cheapest official minimum fee</th><th>Authorised representative if not established</th><th>Small-seller threshold</th><th>Register</th><th>Checked</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+  <noscript><p>The table needs JavaScript. The same data is in <a href="countries.csv">countries.csv</a> and <a href="countries.json">countries.json</a>.</p></noscript>
+</section>
+
+<section id="details"></section>
+</main>
+
+<footer>
+  <p>Data: <a href="countries.json">JSON</a> · <a href="countries.csv">CSV</a> · <a href="feed.xml">RSS of changes</a> · <a href="https://github.com/jesusborobia3/packaging-epr-table">GitHub</a> (one YAML per country; add a country with an official source). Code MIT, data CC BY 4.0.</p>
+</footer>
+<script src="calc.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
