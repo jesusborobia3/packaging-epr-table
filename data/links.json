@@ -1,0 +1,244 @@
+{
+ "https://ara.at/uploads/Dokumente/AGB/ARA-AGB-2025.pdf": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": true,
+  "sha256": "3c0a2c4605b5cf0c02706f03817245a93dcc72ce53e138815940d498c9ba3c5b",
+  "status": 200
+ },
+ "https://ara.at/uploads/Dokumente/Tarifbl%C3%A4tter/ARA-tariff-rates-2026.pdf": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": true,
+  "sha256": "d386b30af38dbe7a4db60eb1480647a077fadca0389bd9f012f3934bd14ce088",
+  "status": 200
+ },
+ "https://bdo.mos.gov.pl": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": false,
+  "sha256": null,
+  "status": 200
+ },
+ "https://business.gov.nl/regulation/packaging-waste-management-contribution/": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": false,
+  "sha256": null,
+  "status": 200
+ },
+ "https://ecd-bo.citeo.com/ecd2/medias/citeo/public/fr/guide-du-tarif-des-emballages-menagers-2026.pdf": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": true,
+  "sha256": "26d409d6c0cbd3020061b1410df250dab31d24c4ec173f83d32e2406861c8632",
+  "status": 200
+ },
+ "https://envalora.es": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": false,
+  "sha256": null,
+  "status": 200
+ },
+ "https://eprrepresentative.com/blog/bareme-emballages-menagers-2027-citeo-leko": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": false,
+  "sha256": null,
+  "status": 200
+ },
+ "https://eur-lex.europa.eu/eli/reg/2025/40/oj": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": false,
+  "sha256": null,
+  "status": 200
+ },
+ "https://projetcelsius.com/blog/citeo-ou-leko-choisir-eco-organisme/": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": false,
+  "sha256": null,
+  "status": 200
+ },
+ "https://vatcompliance.co/it/guide/epr/italia/": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": false,
+  "sha256": null,
+  "status": 200
+ },
+ "https://www.adelphe.fr": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": false,
+  "sha256": null,
+  "status": 200
+ },
+ "https://www.adelphe.fr/wp-content/uploads/2026/03/Guide-Tarifs-2260316-1.pdf": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": true,
+  "sha256": "ef7632f2b27d73398f8655d6ada1ea22e6c832a2f8536693d70f61fa7e4aa16a",
+  "status": 200
+ },
+ "https://www.ara.at": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": false,
+  "sha256": null,
+  "status": 200
+ },
+ "https://www.citeo.com": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": false,
+  "sha256": null,
+  "status": 200
+ },
+ "https://www.conai.org": {
+  "blocked": true,
+  "checked": "2026-12-03",
+  "error": "HTTP 403",
+  "fails": 0,
+  "pdf": false,
+  "status": 403
+ },
+ "https://www.conai.org/download/procedura-semplificata-per-la-dichiarazione-del-contributo-ambientale-conai-sulle-etichette-mod-6-14-aggiornamento-sui-valori-dei-contributi-forfettari-per-lanno-2026": {
+  "blocked": true,
+  "checked": "2026-12-03",
+  "error": "HTTP 403",
+  "fails": 0,
+  "pdf": false,
+  "status": 403
+ },
+ "https://www.conai.org/en/?p=24301": {
+  "blocked": true,
+  "checked": "2026-12-03",
+  "error": "HTTP 403",
+  "fails": 0,
+  "pdf": false,
+  "status": 403
+ },
+ "https://www.dlapiper.com/insights/publications/product-regulation-and-compliance-update-series/2026/march-2026": {
+  "blocked": true,
+  "checked": "2026-12-03",
+  "error": "HTTP 429",
+  "fails": 0,
+  "pdf": false,
+  "status": 429
+ },
+ "https://www.ecoembes.com": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": false,
+  "sha256": null,
+  "status": 200
+ },
+ "https://www.ecoembes.com/sites/default/files/inline-files/recursos/infografia-tarifas-punto-verde-2024.pdf": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": true,
+  "sha256": "d02c7fbc77e8d8c76ffaddfbf72e0185f7b3bc90d2cafe298444b88f94b2abe8",
+  "status": 200
+ },
+ "https://www.fostplus.be": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": false,
+  "sha256": null,
+  "status": 200
+ },
+ "https://www.fostplus.be/en/members/become-a-fost-plus-member": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": false,
+  "sha256": null,
+  "status": 200
+ },
+ "https://www.jusline.at/gesetz/vvo/paragraf/16d.pdf": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": false,
+  "sha256": null,
+  "status": 200
+ },
+ "https://www.leko-organisme.fr/producteurs/": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": false,
+  "sha256": null,
+  "status": 200
+ },
+ "https://www.lizenzero.de": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": false,
+  "sha256": null,
+  "status": 200
+ },
+ "https://www.lizenzero.de/lizenzkosten/": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": false,
+  "sha256": null,
+  "status": 200
+ },
+ "https://www.miteco.gob.es/fr/calidad-y-evaluacion-ambiental/temas/prevencion-y-gestion-residuos/prevencion-y-gestion-residuos/registro-productores-producto-seccion-envases.html": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": false,
+  "sha256": null,
+  "status": 200
+ },
+ "https://www.miteco.gob.es:443/content/dam/miteco/es/calidad-y-evaluacion-ambiental/temas/prevencion-y-gestion-residuos/pptrppenvases_inscripcionyreporte_tcm30-560151.pdf": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": true,
+  "sha256": "0b988a93f83787980b7cbfa88aac55f2647d64f95a2a818f46a4c1a538a6ce3f",
+  "status": 200
+ },
+ "https://www.taxually.com/blog/epr-obligations-by-country": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": false,
+  "sha256": null,
+  "status": 200
+ },
+ "https://www.usp.gv.at/umwelt-verkehr/abfallarten/transport-und-verkaufsverpackungen/bevollmaechtigte-fuer-verpackungen-und-einwegkunststoffprodukte.html": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": false,
+  "sha256": null,
+  "status": 200
+ },
+ "https://www.verpackungsregister.org/en/registration": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": false,
+  "sha256": null,
+  "status": 200
+ },
+ "https://www.verpact.nl": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": false,
+  "sha256": null,
+  "status": 200
+ },
+ "https://www.verpact.nl/sites/default/files/2025-10/PPWR-rollen-v1.pdf": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": true,
+  "sha256": "0feb2c8e91e18482b1b6c9755a3009864d70c87113bfa179657bb49d2fcc4220",
+  "status": 200
+ },
+ "https://www.verpact.nl/sites/default/files/2026-09/vrp_ppwr_micro_ondernemingen_03.pdf": {
+  "checked": "2026-12-03",
+  "fails": 0,
+  "pdf": true,
+  "sha256": "3965f7d764e2b0da4de6ba63afeac8b61c2a1269e1b1a4d380dacd81b7af9091",
+  "status": 200
+ }
+}

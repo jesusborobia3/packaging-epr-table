@@ -36,6 +36,7 @@ A Commission proposal and the Council position of 21 Oct 2026 would narrow the r
 python -m venv .venv && .venv/bin/pip install pyyaml pytest
 .venv/bin/python -m epr.data      # validates and writes dist/countries.json and dist/countries.csv
 .venv/bin/python -m epr.site      # builds the static site in _site/ (table, calculator, site.json, feed.xml)
+.venv/bin/python -m epr.links     # checks every source and updates data/links.json
 .venv/bin/python -m pytest -q
 node --test tests/js/             # calculator tests
 ```
@@ -45,6 +46,12 @@ node --test tests/js/             # calculator tests
 `site/` holds a static page with no build tools: a table of the 27 countries (filter by official fee, no public price or not checked; search by country or scheme), notes and sources per country, and a calculator. Tick the countries you ship to and it adds **only the minimum fees a scheme publishes itself**, lists the countries left out and where you need an authorised representative (its cost is not included). If you give your kg per year, it tells you whether you are under or over a published threshold. It never says you are exempt.
 
 `feed.xml` is an RSS feed of changes to the key fields (cheapest official fee, tariff year, representative rule, thresholds, coverage). `epr.site` compares each build with `data/snapshot.json` and appends to `data/events.json`.
+
+## Automation
+
+- `ci.yml`: on every PR, validates the YAML files, runs the Python and calculator tests and builds the site.
+- `pages.yml`: on every push to `main`, builds the site, commits the change log (`data/events.json`, `data/snapshot.json`) and publishes to GitHub Pages.
+- `links.yml`: every Wednesday, `python -m epr.links` fetches each source (34 URLs, 1 s apart). A source that fails two weeks in a row, or a PDF whose SHA-256 changed (often a new tariff), opens one issue labelled `source-check`. 401/403/429 answers are bot walls (CONAI sits behind one) and are stored as `blocked`, not reported. State lives in `data/links.json`.
 
 ## License
 
