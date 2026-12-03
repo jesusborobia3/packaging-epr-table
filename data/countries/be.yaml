@@ -6,10 +6,11 @@ register:
   url: https://www.fostplus.be/en/members/become-a-fost-plus-member
   source: {url: "https://www.fostplus.be/en/members/become-a-fost-plus-member", type: official, checked: 2026-12-03}
 authorised_rep:
-  required: unknown
-  status: unknown
-  note: Fost Plus refers foreign companies and web shops to its customer service (members@fostplus.be).
-  source: {url: "https://www.fostplus.be/en/members/become-a-fost-plus-member", type: official, checked: 2026-12-03}
+  required: "from 2026-08-12"
+  status: in_force
+  note: PPWR art. 45 applies directly. Fost Plus has no public page on it and refers foreign companies and web shops to members@fostplus.be.
+  source: {url: "https://eur-lex.europa.eu/eli/reg/2025/40/oj", type: official, checked: 2026-12-03}
+  see_also: {url: "https://www.fostplus.be/en/members/become-a-fost-plus-member", type: official, checked: 2026-12-03}
 small_threshold:
   note: No weight threshold to join. The 300 t / 100 t figures on the page are for the three-year prevention plan.
   kg_per_year: 0
@@ -22,6 +23,8 @@ pros:
     note: 50 € per year with direct debit.
     vat: unknown
     source: {url: "https://www.fostplus.be/en/members/become-a-fost-plus-member", type: official, checked: 2026-12-03}
-unconfirmed: []
+unconfirmed:
+  - claim: "A Commission proposal (Dec 2025) and the Council position (2026-10-21) would suspend or narrow the authorised representative duty for producers established in another Member State. Not law yet."
+    source: {url: "https://www.taxually.com/blog/epr-obligations-by-country", type: consultancy, checked: 2026-12-03}
 gaps:
   - Rules for foreign web shops (authorised representative, IVCIE declaration).

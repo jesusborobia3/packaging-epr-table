@@ -20,6 +20,7 @@ COUNTRIES_DIR = ROOT / "data" / "countries"
 SOURCE_TYPES = {"official", "consultancy"}
 REP_REQUIRED = {"yes", "no", "unknown", "from 2026-08-12"}
 REP_STATUS = {"in_force", "proposed", "unknown"}
+COVERAGE = {"skeleton", "partial", "full"}
 EU27 = set(
     "AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT LU MT NL PL PT RO SK SI ES SE".split()
 )
@@ -69,7 +70,12 @@ def validate(doc: dict, filename: str = "?") -> list[str]:
     if errs:
         return errs
 
-    errs += _check_source(doc["register"].get("source"), f"{filename}: register", True)
+    coverage = doc.get("coverage", "partial")
+    if coverage not in COVERAGE:
+        errs.append(f"{filename}: coverage must be one of {sorted(COVERAGE)}")
+    reg = doc["register"] or {}
+    if coverage != "skeleton" or reg.get("url") or reg.get("source") is not None:
+        errs += _check_source(reg.get("source"), f"{filename}: register", True)
 
     rep = doc["authorised_rep"]
     if str(rep.get("required")) not in REP_REQUIRED:
@@ -80,6 +86,9 @@ def validate(doc: dict, filename: str = "?") -> list[str]:
         errs += _check_source(rep.get("source"), f"{filename}: authorised_rep", True)
     elif rep.get("source") is not None:
         errs += _check_source(rep.get("source"), f"{filename}: authorised_rep", False)
+
+    if rep.get("see_also") is not None:
+        errs += _check_source(rep["see_also"], f"{filename}: authorised_rep.see_also", False)
 
     th = doc["small_threshold"]
     has_number = any(k in th for k in ("kg_per_year", "units_per_year"))
@@ -144,12 +153,12 @@ def export(docs: list[dict], out_dir: Path) -> None:
     with open(out_dir / "countries.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow([
-            "country", "name", "register_url", "authorised_rep_required", "authorised_rep_status",
+            "country", "name", "coverage", "register_url", "authorised_rep_required", "authorised_rep_status",
             "small_threshold", "cheapest_official_min_fee_eur", "updated",
         ])
         for d in docs:
             w.writerow([
-                d["country"], d["name"], d["register"].get("url", ""),
+                d["country"], d["name"], d.get("coverage", "partial"), (d["register"] or {}).get("url") or "",
                 d["authorised_rep"].get("required"), d["authorised_rep"].get("status"),
                 d["small_threshold"].get("note", ""),
                 "" if cheapest_official_fee(d) is None else cheapest_official_fee(d),

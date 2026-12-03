@@ -6,10 +6,10 @@ register:
   url: https://www.miteco.gob.es/fr/calidad-y-evaluacion-ambiental/temas/prevencion-y-gestion-residuos/prevencion-y-gestion-residuos/registro-productores-producto-seccion-envases.html
   source: {url: "https://www.miteco.gob.es/fr/calidad-y-evaluacion-ambiental/temas/prevencion-y-gestion-residuos/prevencion-y-gestion-residuos/registro-productores-producto-seccion-envases.html", type: official, checked: 2026-12-03}
 authorised_rep:
-  required: unknown
-  status: unknown
-  note: Several consultancies say a Spain-based representative is required; no official source found yet.
-  source: null
+  required: "from 2026-08-12"
+  status: in_force
+  note: PPWR art. 45 applies directly. No MITECO page on how to register through a representative found yet.
+  source: {url: "https://eur-lex.europa.eu/eli/reg/2025/40/oj", type: official, checked: 2026-12-03}
 small_threshold:
   note: Simplified information for producers placing less than 15 t on the market (MITECO registration and reporting guide).
   kg_per_year: 15000
@@ -27,8 +27,10 @@ pros:
     min_fee_eur: null
     note: Not checked yet.
     source: null
-unconfirmed: []
+unconfirmed:
+  - claim: "A Commission proposal (Dec 2025) and the Council position (2026-10-21) would suspend or narrow the authorised representative duty for producers established in another Member State. Not law yet."
+    source: {url: "https://www.taxually.com/blog/epr-obligations-by-country", type: consultancy, checked: 2026-12-03}
 gaps:
-  - Official rule on the authorised representative for non-established sellers.
+  - MITECO procedure for registering through an authorised representative.
   - Whether a Spanish tax ID (NIF) is needed to register.
   - Ecovidrio guide (download blocked from the build box).

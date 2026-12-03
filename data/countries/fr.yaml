@@ -23,6 +23,15 @@ pros:
     flat_fee_condition: "< 10,000 UVC per year"
     vat: excluded
     source: {url: "https://ecd-bo.citeo.com/ecd2/medias/citeo/public/fr/guide-du-tarif-des-emballages-menagers-2026.pdf", type: official, checked: 2026-12-03}
+  - name: Adelphe
+    url: https://www.adelphe.fr
+    year: 2026
+    min_fee_eur: 110
+    flat_fee_eur: 110
+    flat_fee_condition: "< 10,000 UVC per year"
+    vat: excluded
+    note: "110 € HT is also the minimum invoice of the contract, covering household packaging and graphic paper (< 5 t of paper)."
+    source: {url: "https://www.adelphe.fr/wp-content/uploads/2026/03/Guide-Tarifs-2260316-1.pdf", type: official, checked: 2026-12-03}
   - name: Léko
     url: https://www.leko-organisme.fr/producteurs/
     year: 2026
@@ -35,5 +44,4 @@ unconfirmed:
   - claim: "Léko changed its 2027 tariff three times in October 2026; revised minimum 110 € HT."
     source: {url: "https://eprrepresentative.com/blog/bareme-emballages-menagers-2027-citeo-leko", type: consultancy, checked: 2026-12-03}
 gaps:
-  - Adelphe minimum fee.
   - Citeo 2027 guide (not yet read).

@@ -6,10 +6,11 @@ register:
   url: https://www.verpact.nl
   source: {url: "https://www.verpact.nl/sites/default/files/2026-09/vrp_ppwr_micro_ondernemingen_03.pdf", type: official, checked: 2026-12-03}
 authorised_rep:
-  required: unknown
-  status: unknown
-  note: Not checked against an official source yet.
-  source: null
+  required: "from 2026-08-12"
+  status: in_force
+  note: PPWR art. 45. Verpact's role sheet defines the "gemachtigd vertegenwoordiger voor de UPV" as a Dutch company that carries out the producer register and EPR duties for a non-Dutch producer. Below the 50,000 kg threshold you still may have to register once the producer register opens (expected before Q2 2028).
+  source: {url: "https://eur-lex.europa.eu/eli/reg/2025/40/oj", type: official, checked: 2026-12-03}
+  see_also: {url: "https://www.verpact.nl/sites/default/files/2025-10/PPWR-rollen-v1.pdf", type: official, checked: 2026-12-03}
 small_threshold:
   note: Below 50,000 kg of packaging per year you neither declare nor pay. Also applies to foreign web shops selling to Dutch consumers. Verpact expects the threshold to end with the first report to the producer register, "expected from 2029" at the latest. Does not apply to single-use plastics or deposit packaging.
   kg_per_year: 50000
@@ -22,6 +23,8 @@ pros:
     min_fee_eur: 0
     note: 0 € while you stay below 50,000 kg per year.
     source: {url: "https://business.gov.nl/regulation/packaging-waste-management-contribution/", type: official, checked: 2026-12-03}
-unconfirmed: []
+unconfirmed:
+  - claim: "A Commission proposal (Dec 2025) and the Council position (2026-10-21) would suspend or narrow the authorised representative duty for producers established in another Member State. Not law yet."
+    source: {url: "https://www.taxually.com/blog/epr-obligations-by-country", type: consultancy, checked: 2026-12-03}
 gaps:
-  - Authorised representative rule for sellers not established in NL.
+  - Whether Verpact itself will act as authorised representative (mentioned as possible in a 2025 Verpact slide deck, no rights attached).

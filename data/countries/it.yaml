@@ -6,10 +6,11 @@ register:
   url: https://www.conai.org/en/?p=24301
   source: {url: "https://www.conai.org/en/?p=24301", type: official, checked: 2026-12-03}
 authorised_rep:
-  required: unknown
-  status: unknown
-  note: CONAI has a page on foreign sellers using platforms (art. 178-quater D.Lgs. 152/2006, simplified procedure), but it blocks automated reading.
-  source: {url: "https://www.conai.org/en/?p=24301", type: official, checked: 2026-12-03}
+  required: "from 2026-08-12"
+  status: in_force
+  note: PPWR art. 45 applies directly. CONAI has a page on foreign sellers using platforms (art. 178-quater D.Lgs. 152/2006, simplified procedure), but it blocks automated reading.
+  source: {url: "https://eur-lex.europa.eu/eli/reg/2025/40/oj", type: official, checked: 2026-12-03}
+  see_also: {url: "https://www.conai.org/en/?p=24301", type: official, checked: 2026-12-03}
 small_threshold:
   note: Not confirmed.
   source: null
@@ -21,6 +22,8 @@ pros:
     note: 2026 flat-rate contributions are in an official PDF that blocks automated download.
     source: {url: "https://www.conai.org/download/procedura-semplificata-per-la-dichiarazione-del-contributo-ambientale-conai-sulle-etichette-mod-6-14-aggiornamento-sui-valori-dei-contributi-forfettari-per-lanno-2026", type: official, checked: 2026-12-03}
 unconfirmed:
+  - claim: "A Commission proposal (Dec 2025) and the Council position (2026-10-21) would suspend or narrow the authorised representative duty for producers established in another Member State. Not law yet."
+    source: {url: "https://www.taxually.com/blog/epr-obligations-by-country", type: consultancy, checked: 2026-12-03}
   - claim: "Representative with Italian VAT number (partita IVA) and certified e-mail (PEC); RENAP registration within 60 days."
     source: {url: "https://vatcompliance.co/it/guide/epr/italia/", type: consultancy, checked: 2026-12-03}
 gaps:

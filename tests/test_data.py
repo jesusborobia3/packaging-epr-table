@@ -118,3 +118,39 @@ def test_export(tmp_path):
     rows = list(csv.DictReader(open(tmp_path / "countries.csv")))
     assert {r["country"] for r in rows} == {d["country"] for d in docs}
     assert next(r for r in rows if r["country"] == "AT")["cheapest_official_min_fee_eur"] == "90"
+
+
+SKEL = {"register": {"name": None, "url": None, "source": None}}
+
+
+def test_skeleton_may_lack_register():
+    assert validate(doc(coverage="skeleton", **SKEL), "at.yaml") == []
+
+
+def test_non_skeleton_needs_register_source():
+    assert any("register" in e for e in validate(doc(**SKEL), "at.yaml"))
+
+
+def test_skeleton_with_register_url_needs_source():
+    reg = {"name": "x", "url": "https://r.at", "source": None}
+    assert validate(doc(coverage="skeleton", register=reg), "at.yaml")
+
+
+def test_bad_coverage_rejected():
+    assert any("coverage" in e for e in validate(doc(coverage="done"), "at.yaml"))
+
+
+def test_see_also_checked():
+    rep = {"required": "unknown", "status": "unknown", "source": None, "see_also": {"url": "http://x", "type": "official", "checked": "2026-12-03"}}
+    assert any("see_also" in e for e in validate(doc(authorised_rep=rep), "at.yaml"))
+
+
+def test_all_eu27_present():
+    from epr.data import EU27
+    assert {d["country"] for d in load_all()} == EU27
+
+
+def test_france_has_two_official_flat_fees():
+    fr = next(d for d in load_all() if d["country"] == "FR")
+    names = {p["name"] for p in fr["pros"] if p.get("flat_fee_eur") == 110}
+    assert names == {"Citeo", "Adelphe"}

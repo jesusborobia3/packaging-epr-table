@@ -1,0 +1,21 @@
+country: SK
+name: Slovakia
+coverage: skeleton
+updated: 2026-12-03
+register:
+  name: null
+  url: null
+  source: null
+authorised_rep:
+  required: "from 2026-08-12"
+  status: in_force
+  note: PPWR art. 45 applies directly in every Member State. National procedure not checked yet.
+  source: {url: "https://eur-lex.europa.eu/eli/reg/2025/40/oj", type: official, checked: 2026-12-03}
+small_threshold:
+  note: Not checked yet.
+pros: []
+unconfirmed: []
+gaps:
+  - Official packaging register (name, link, fee).
+  - Small-producer threshold, if any.
+  - Compliance schemes (PROs) and their published minimum fee.
