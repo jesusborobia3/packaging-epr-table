@@ -1,5 +1,7 @@
 # packaging-epr-table
 
+> **Archived on 19 December 2026.** This repo is read-only and the sources are no longer checked. The fees are **2026 tariffs** and may be wrong from 1 January 2027. Look up the current price on the linked source before you use any figure.
+
 An open table of what it takes for a small online seller to comply with packaging EPR in each EU country after the PPWR (12 Aug 2026): where to register, whether you need an authorised representative, the small-seller threshold and the **cheapest published minimum fee** of the compliance schemes (PROs). Each figure comes with its source and the date it was checked.
 
 **This is data with sources. It is not legal advice.** Rules are changing (the authorised representative rule, national reforms). Always check the linked source before you act.
@@ -14,7 +16,7 @@ An open table of what it takes for a small online seller to comply with packagin
 
 ## Status (2026-12-03)
 
-All 27 EU countries have a file. 8 are researched (`coverage: partial`); the other 19 are skeletons that only state the PPWR art. 45 rule and list what is missing. Adding one with official sources is a good first contribution.
+All 27 EU countries have a file. 8 are researched (`coverage: partial`); the other 19 are skeletons that only state the PPWR art. 45 rule and list what is missing.
 
 | Country | Cheapest official minimum fee | Representative if not established |
 |---|---|---|
@@ -48,6 +50,8 @@ node --test tests/js/             # calculator tests
 `feed.xml` is an RSS feed of changes to the key fields (cheapest official fee, tariff year, representative rule, thresholds, coverage). `epr.site` compares each build with `data/snapshot.json` and appends to `data/events.json`.
 
 ## Automation
+
+These workflows stopped when the repo was archived.
 
 - `ci.yml`: on every PR, validates the YAML files, runs the Python and calculator tests and builds the site.
 - `pages.yml`: on every push to `main`, builds the site, commits the change log (`data/events.json`, `data/snapshot.json`) and publishes to GitHub Pages.
